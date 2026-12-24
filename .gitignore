@@ -1,0 +1,6 @@
+*.log
+*.tmp
+*.json
+!hooks.example.json
+*.bak
+.env*
